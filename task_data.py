@@ -803,7 +803,7 @@ gender_easy = [
     {
         "prime_text": "Бабушка посадила цветы",
         "stimulus_text": "Медсестра всегда __ зеленку мне на ранки",
-        "answers": ('взвешивала', 'взвешивали'),
+        "answers": ('капала', 'капал'),
         "audio_answers": ('vzveshivala.mp3', 'vzveshivali.mp3'),
         "hint": "Что делала?",
         "audio": "4_1_1_24.mp3",
